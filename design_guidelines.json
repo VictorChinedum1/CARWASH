@@ -1,0 +1,100 @@
+{
+  "project_name": "TURBO Car Wash",
+  "design_philosophy": {
+    "identity": "High-Octane Precision. A fusion of motorsport aesthetics and industrial cleanliness.",
+    "core_values": ["Speed", "Precision", "Luxury", "Trust"],
+    "emotional_tone": "Masculine, Sleek, Industrial, Trustworthy",
+    "visual_style": "Dark Mode First. High contrast, asphalt textures, metallic sheens, neon red accents."
+  },
+  "typography": {
+    "font_family": {
+      "heading": "Barlow Condensed, sans-serif",
+      "body": "Manrope, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "scale": {
+      "h1": "text-6xl md:text-8xl font-bold tracking-tighter uppercase leading-[0.9]",
+      "h2": "text-4xl md:text-6xl font-bold tracking-tight uppercase",
+      "h3": "text-2xl md:text-4xl font-semibold tracking-tight uppercase",
+      "body_lg": "text-lg md:text-xl font-medium tracking-wide",
+      "body": "text-base font-normal leading-relaxed text-muted-foreground",
+      "label": "text-xs font-bold tracking-[0.2em] uppercase text-primary"
+    },
+    "pairing_rule": "Use 'Barlow Condensed' for all headings to create vertical rhythm. Use 'Manrope' for body text for maximum legibility on dark backgrounds."
+  },
+  "colors": {
+    "palette": {
+      "primary": "#FF3B30",
+      "primary_hover": "#D63026",
+      "background": "#050505",
+      "surface": "#121212",
+      "surface_highlight": "#1E1E1E",
+      "text_main": "#FFFFFF",
+      "text_muted": "#A1A1AA",
+      "border": "#27272A",
+      "accent_silver": "#E4E4E7"
+    },
+    "gradients": {
+      "turbo_glow": "linear-gradient(135deg, #FF3B30 0%, #FF9500 100%)",
+      "dark_metal": "linear-gradient(180deg, #1A1A1A 0%, #050505 100%)",
+      "glass": "linear-gradient(180deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.01) 100%)"
+    },
+    "usage_rules": "Background is deep obsidian (#050505), NOT pure black. Text is white. Primary Red (#FF3B30) is used sparingly for CTAs and accents. Do not use gradients for text."
+  },
+  "layout_grid": {
+    "container": "max-w-[1400px] mx-auto px-6 md:px-12",
+    "section_spacing": "py-24 md:py-32",
+    "grid_system": "grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-12",
+    "bento_grid": "Use 'grid-cols-1 md:grid-cols-4 lg:grid-cols-6' with spans to create asymmetrical layouts."
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-white hover:bg-primary/90 rounded-none skew-x-[-10deg] px-8 py-4 font-bold tracking-wider uppercase transition-transform hover:skew-x-[-10deg] hover:-translate-y-1",
+      "secondary": "bg-transparent border border-white/20 text-white hover:bg-white/10 rounded-none skew-x-[-10deg] px-8 py-4 font-bold tracking-wider uppercase transition-colors",
+      "ghost": "text-white/60 hover:text-primary uppercase tracking-widest text-sm font-bold"
+    },
+    "cards": {
+      "service_card": "group relative overflow-hidden bg-surface border border-white/10 p-8 hover:border-primary/50 transition-colors duration-300",
+      "pricing_card": "relative flex flex-col bg-surface border border-white/10 p-8 h-full hover:border-primary/50 transition-all duration-300 hover:shadow-[0_0_30px_rgba(255,59,48,0.1)]",
+      "glass_panel": "backdrop-blur-xl bg-black/40 border border-white/10"
+    },
+    "inputs": {
+      "default": "bg-white/5 border-white/10 text-white placeholder:text-white/30 focus:border-primary focus:ring-1 focus:ring-primary h-12 rounded-none"
+    }
+  },
+  "visual_enhancers": {
+    "textures": "Use subtle grain/noise overlay on the background to prevent banding.",
+    "borders": "Use 1px borders with 10% opacity for structure.",
+    "shadows": "Avoid drop shadows. Use 'Glows' (colored box-shadows) for active states.",
+    "scroll_trigger": "Elements should fade up and scale in slightly (0.95 -> 1.0) as they enter the viewport."
+  },
+  "image_urls": {
+    "hero_bg": "https://images.unsplash.com/photo-1704476944927-aaef1fdec0ce?q=80&w=2000&auto=format&fit=crop",
+    "secondary_car": "https://images.unsplash.com/photo-1764693756664-769420e4ad6e?q=80&w=1200&auto=format&fit=crop",
+    "texture_water": "https://images.unsplash.com/photo-1644329615817-036a646f9348?q=80&w=1000&auto=format&fit=crop",
+    "service_foam": "https://images.unsplash.com/photo-1601362840469-51e4d8d58785?q=80&w=800&auto=format&fit=crop",
+    "gallery_1": "https://images.unsplash.com/photo-1605218427306-6354db696faa?q=80&w=800&auto=format&fit=crop",
+    "gallery_2": "https://images.unsplash.com/photo-1493238792015-1a35e5ef08cf?q=80&w=800&auto=format&fit=crop",
+    "gallery_3": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=800&auto=format&fit=crop",
+    "gallery_4": "https://images.unsplash.com/photo-1583121274602-3e2820c698d9?q=80&w=800&auto=format&fit=crop",
+    "gallery_5": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=800&auto=format&fit=crop"
+  },
+  "motion": {
+    "libraries": ["framer-motion", "lenis"],
+    "implementation_guide": {
+      "scroll": "Initialize Lenis in the root layout for smooth momentum scrolling.",
+      "transitions": "Use 'easeOut' with duration 0.4s for UI interactions. Use 'spring' for layout shifts.",
+      "stagger": "Stagger children by 0.1s in lists or grids."
+    }
+  },
+  "universal_guidelines": [
+    "Do not use generic 'Inter' font for headings.",
+    "Do not use gradients for text.",
+    "Ensure 3:1 contrast ratio for all text.",
+    "Use 'data-testid' on all interactive elements.",
+    "Avoid standard 'Bootstrap' column layouts. Use asymmetric grids.",
+    "Buttons should be rectangular or skewed, NOT rounded-full (pill shaped) for this brand.",
+    "Use 'sonner' for toasts.",
+    "Mobile images max height 80vh."
+  ]
+}

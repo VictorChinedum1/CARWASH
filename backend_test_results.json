@@ -1,0 +1,73 @@
+{
+  "timestamp": "2026-02-09T00:37:52.529675",
+  "total_tests": 13,
+  "passed_tests": 13,
+  "success_rate": "100.0%",
+  "test_details": [
+    {
+      "test_name": "Root endpoint (/api/)",
+      "status": "PASSED",
+      "details": "Response: {'message': 'Lefkosa Oto Y\u0131kama API'}"
+    },
+    {
+      "test_name": "Services endpoint",
+      "status": "PASSED",
+      "details": "Found 6 services"
+    },
+    {
+      "test_name": "Packages endpoint",
+      "status": "PASSED",
+      "details": "Found 3 packages with correct pricing: [500.0, 850.0, 1250.0]"
+    },
+    {
+      "test_name": "Create booking",
+      "status": "PASSED",
+      "details": "Booking created with ID: 5094fa88-1120-4d7f-a5a9-573688eec9fd"
+    },
+    {
+      "test_name": "Get bookings",
+      "status": "PASSED",
+      "details": "Retrieved 9 bookings"
+    },
+    {
+      "test_name": "Create contact",
+      "status": "PASSED",
+      "details": "Contact created with ID: 6b49cca3-4f19-4078-9542-d57b45238b68"
+    },
+    {
+      "test_name": "Get contacts",
+      "status": "PASSED",
+      "details": "Retrieved 4 contacts"
+    },
+    {
+      "test_name": "Admin login",
+      "status": "PASSED",
+      "details": "Admin login successful"
+    },
+    {
+      "test_name": "Admin get bookings",
+      "status": "PASSED",
+      "details": "Retrieved 9 bookings as admin"
+    },
+    {
+      "test_name": "Create booking",
+      "status": "PASSED",
+      "details": "Booking created with ID: ee17298b-7e44-4595-9d94-c0680df2596b"
+    },
+    {
+      "test_name": "Admin approve booking",
+      "status": "PASSED",
+      "details": "Booking ee17298b-7e44-4595-9d94-c0680df2596b approved successfully"
+    },
+    {
+      "test_name": "Create booking",
+      "status": "PASSED",
+      "details": "Booking created with ID: ccd3c0ce-d8f6-411c-82b9-1851a3af8839"
+    },
+    {
+      "test_name": "Admin decline booking",
+      "status": "PASSED",
+      "details": "Booking ccd3c0ce-d8f6-411c-82b9-1851a3af8839 declined successfully"
+    }
+  ]
+}
